@@ -1,0 +1,4 @@
+project_id = "visaicacjsyfhwjfuiyu"
+
+[functions.campus-chat]
+verify_jwt = false

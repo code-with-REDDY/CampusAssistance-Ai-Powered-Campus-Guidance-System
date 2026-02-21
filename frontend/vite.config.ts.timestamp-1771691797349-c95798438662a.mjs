@@ -1,0 +1,44 @@
+// frontend/vite.config.ts
+import { defineConfig } from "file:///C:/Users/anjir/Downloads/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/node_modules/vite/dist/node/index.js";
+import react from "file:///C:/Users/anjir/Downloads/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/node_modules/@vitejs/plugin-react-swc/index.js";
+import path from "path";
+import { fileURLToPath } from "url";
+import tailwindcss from "file:///C:/Users/anjir/Downloads/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/node_modules/tailwindcss/lib/index.js";
+import autoprefixer from "file:///C:/Users/anjir/Downloads/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/node_modules/autoprefixer/lib/autoprefixer.js";
+var __vite_injected_original_import_meta_url = "file:///C:/Users/anjir/Downloads/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/CampusAssistance-Ai-Powered-Campus-Guidance-System-main/frontend/vite.config.ts";
+var __filename = fileURLToPath(__vite_injected_original_import_meta_url);
+var __dirname = path.dirname(__filename);
+var vite_config_default = defineConfig(({ mode }) => ({
+  // Root is the frontend/ directory (where index.html lives)
+  root: __dirname,
+  // Load .env from the project root (one level up from frontend/)
+  envDir: path.resolve(__dirname, ".."),
+  server: {
+    host: "::",
+    port: 8080
+  },
+  plugins: [react()],
+  css: {
+    postcss: {
+      plugins: [
+        // Explicitly point Tailwind to its config using an absolute path,
+        // so it works correctly when npm run dev is called from project root.
+        tailwindcss({ config: path.resolve(__dirname, "./tailwind.config.ts") }),
+        autoprefixer()
+      ]
+    }
+  },
+  resolve: {
+    alias: {
+      "@": path.resolve(__dirname, "./src")
+    }
+  },
+  build: {
+    outDir: path.resolve(__dirname, "../dist"),
+    emptyOutDir: true
+  }
+}));
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsiZnJvbnRlbmQvdml0ZS5jb25maWcudHMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJDOlxcXFxVc2Vyc1xcXFxhbmppclxcXFxEb3dubG9hZHNcXFxcQ2FtcHVzQXNzaXN0YW5jZS1BaS1Qb3dlcmVkLUNhbXB1cy1HdWlkYW5jZS1TeXN0ZW0tbWFpblxcXFxDYW1wdXNBc3Npc3RhbmNlLUFpLVBvd2VyZWQtQ2FtcHVzLUd1aWRhbmNlLVN5c3RlbS1tYWluXFxcXGZyb250ZW5kXCI7Y29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2ZpbGVuYW1lID0gXCJDOlxcXFxVc2Vyc1xcXFxhbmppclxcXFxEb3dubG9hZHNcXFxcQ2FtcHVzQXNzaXN0YW5jZS1BaS1Qb3dlcmVkLUNhbXB1cy1HdWlkYW5jZS1TeXN0ZW0tbWFpblxcXFxDYW1wdXNBc3Npc3RhbmNlLUFpLVBvd2VyZWQtQ2FtcHVzLUd1aWRhbmNlLVN5c3RlbS1tYWluXFxcXGZyb250ZW5kXFxcXHZpdGUuY29uZmlnLnRzXCI7Y29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2ltcG9ydF9tZXRhX3VybCA9IFwiZmlsZTovLy9DOi9Vc2Vycy9hbmppci9Eb3dubG9hZHMvQ2FtcHVzQXNzaXN0YW5jZS1BaS1Qb3dlcmVkLUNhbXB1cy1HdWlkYW5jZS1TeXN0ZW0tbWFpbi9DYW1wdXNBc3Npc3RhbmNlLUFpLVBvd2VyZWQtQ2FtcHVzLUd1aWRhbmNlLVN5c3RlbS1tYWluL2Zyb250ZW5kL3ZpdGUuY29uZmlnLnRzXCI7aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSBcInZpdGVcIjtcclxuaW1wb3J0IHJlYWN0IGZyb20gXCJAdml0ZWpzL3BsdWdpbi1yZWFjdC1zd2NcIjtcclxuaW1wb3J0IHBhdGggZnJvbSBcInBhdGhcIjtcclxuaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gXCJ1cmxcIjtcclxuaW1wb3J0IHRhaWx3aW5kY3NzIGZyb20gXCJ0YWlsd2luZGNzc1wiO1xyXG5pbXBvcnQgYXV0b3ByZWZpeGVyIGZyb20gXCJhdXRvcHJlZml4ZXJcIjtcclxuXHJcbmNvbnN0IF9fZmlsZW5hbWUgPSBmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCk7XHJcbmNvbnN0IF9fZGlybmFtZSA9IHBhdGguZGlybmFtZShfX2ZpbGVuYW1lKTtcclxuXHJcbi8vIGh0dHBzOi8vdml0ZWpzLmRldi9jb25maWcvXHJcbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZygoeyBtb2RlIH0pID0+ICh7XHJcbiAgLy8gUm9vdCBpcyB0aGUgZnJvbnRlbmQvIGRpcmVjdG9yeSAod2hlcmUgaW5kZXguaHRtbCBsaXZlcylcclxuICByb290OiBfX2Rpcm5hbWUsXHJcbiAgLy8gTG9hZCAuZW52IGZyb20gdGhlIHByb2plY3Qgcm9vdCAob25lIGxldmVsIHVwIGZyb20gZnJvbnRlbmQvKVxyXG4gIGVudkRpcjogcGF0aC5yZXNvbHZlKF9fZGlybmFtZSwgXCIuLlwiKSxcclxuICBzZXJ2ZXI6IHtcclxuICAgIGhvc3Q6IFwiOjpcIixcclxuICAgIHBvcnQ6IDgwODAsXHJcbiAgfSxcclxuICBwbHVnaW5zOiBbcmVhY3QoKV0sXHJcbiAgY3NzOiB7XHJcbiAgICBwb3N0Y3NzOiB7XHJcbiAgICAgIHBsdWdpbnM6IFtcclxuICAgICAgICAvLyBFeHBsaWNpdGx5IHBvaW50IFRhaWx3aW5kIHRvIGl0cyBjb25maWcgdXNpbmcgYW4gYWJzb2x1dGUgcGF0aCxcclxuICAgICAgICAvLyBzbyBpdCB3b3JrcyBjb3JyZWN0bHkgd2hlbiBucG0gcnVuIGRldiBpcyBjYWxsZWQgZnJvbSBwcm9qZWN0IHJvb3QuXHJcbiAgICAgICAgdGFpbHdpbmRjc3MoeyBjb25maWc6IHBhdGgucmVzb2x2ZShfX2Rpcm5hbWUsIFwiLi90YWlsd2luZC5jb25maWcudHNcIikgfSksXHJcbiAgICAgICAgYXV0b3ByZWZpeGVyKCksXHJcbiAgICAgIF0sXHJcbiAgICB9LFxyXG4gIH0sXHJcbiAgcmVzb2x2ZToge1xyXG4gICAgYWxpYXM6IHtcclxuICAgICAgXCJAXCI6IHBhdGgucmVzb2x2ZShfX2Rpcm5hbWUsIFwiLi9zcmNcIiksXHJcbiAgICB9LFxyXG4gIH0sXHJcbiAgYnVpbGQ6IHtcclxuICAgIG91dERpcjogcGF0aC5yZXNvbHZlKF9fZGlybmFtZSwgXCIuLi9kaXN0XCIpLFxyXG4gICAgZW1wdHlPdXREaXI6IHRydWUsXHJcbiAgfSxcclxufSkpO1xyXG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQW1uQixTQUFTLG9CQUFvQjtBQUNocEIsT0FBTyxXQUFXO0FBQ2xCLE9BQU8sVUFBVTtBQUNqQixTQUFTLHFCQUFxQjtBQUM5QixPQUFPLGlCQUFpQjtBQUN4QixPQUFPLGtCQUFrQjtBQUw4WCxJQUFNLDJDQUEyQztBQU94YyxJQUFNLGFBQWEsY0FBYyx3Q0FBZTtBQUNoRCxJQUFNLFlBQVksS0FBSyxRQUFRLFVBQVU7QUFHekMsSUFBTyxzQkFBUSxhQUFhLENBQUMsRUFBRSxLQUFLLE9BQU87QUFBQTtBQUFBLEVBRXpDLE1BQU07QUFBQTtBQUFBLEVBRU4sUUFBUSxLQUFLLFFBQVEsV0FBVyxJQUFJO0FBQUEsRUFDcEMsUUFBUTtBQUFBLElBQ04sTUFBTTtBQUFBLElBQ04sTUFBTTtBQUFBLEVBQ1I7QUFBQSxFQUNBLFNBQVMsQ0FBQyxNQUFNLENBQUM7QUFBQSxFQUNqQixLQUFLO0FBQUEsSUFDSCxTQUFTO0FBQUEsTUFDUCxTQUFTO0FBQUE7QUFBQTtBQUFBLFFBR1AsWUFBWSxFQUFFLFFBQVEsS0FBSyxRQUFRLFdBQVcsc0JBQXNCLEVBQUUsQ0FBQztBQUFBLFFBQ3ZFLGFBQWE7QUFBQSxNQUNmO0FBQUEsSUFDRjtBQUFBLEVBQ0Y7QUFBQSxFQUNBLFNBQVM7QUFBQSxJQUNQLE9BQU87QUFBQSxNQUNMLEtBQUssS0FBSyxRQUFRLFdBQVcsT0FBTztBQUFBLElBQ3RDO0FBQUEsRUFDRjtBQUFBLEVBQ0EsT0FBTztBQUFBLElBQ0wsUUFBUSxLQUFLLFFBQVEsV0FBVyxTQUFTO0FBQUEsSUFDekMsYUFBYTtBQUFBLEVBQ2Y7QUFDRixFQUFFOyIsCiAgIm5hbWVzIjogW10KfQo=

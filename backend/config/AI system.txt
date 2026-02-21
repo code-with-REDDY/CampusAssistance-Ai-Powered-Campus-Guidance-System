@@ -1,0 +1,7 @@
+# Campus Assistance - AI System Configuration
+# Reference file for environment variable names needed
+
+# Supabase Configuration (set in .env)
+VITE_SUPABASE_PROJECT_ID=<your_project_id>
+VITE_SUPABASE_PUBLISHABLE_KEY=<your_publishable_key>
+VITE_SUPABASE_URL=<your_supabase_url>
